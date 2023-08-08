@@ -29,11 +29,28 @@
 
 ## POSTS
 
-### GET /api/:username/:gallery
+### GET /api/:username/gallery
 * View all WSCO post
 
-### POST /api/:username/:gallery
+### POST /api/:username/gallery
 * Create new WSCO post
 
+### PUT /api/:username/gallery/:postId
+* Edit a WSCO post
 
+### DELETE /api/:username/gallery/:postId
+* Delete a WSCO post
 
+## JOURNALS
+
+### GET /api/:username/journals
+* View all of a user's journals
+
+### POST /api/:username/journals
+* Create a new journal for a user
+
+### PUT /api/:username/journals/:journalTitle
+* Edit a user's journal
+
+### DELETE /api/:username/journals/:journalTitle
+* Delete a user's journal
