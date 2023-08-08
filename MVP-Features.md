@@ -34,5 +34,6 @@
  * Logged in and logged out users can view other user's collections
  * Logged in users can edit their collections
 
-## Future Features
-* Users can search for 
+## Bonus Features
+1. Users can view a Feed that shows randomized User's post
+2. Users can view a What's New page that shows WSCO's latest hot features
