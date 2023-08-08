@@ -38,7 +38,7 @@ When I'm on the /login page:
 ## POSTS
 
 ### Create Post
-* As a logged in user, I want to be able to post new images to the users VSCO feed page
+* As a logged in user, I want to be able to post new images to the users WSCO feed page
 
 * When I'm on the /gallery page:
 1. I can view all of a user's posts so that I can interact with the user's post by creating a comment or adding the post to a user collection
@@ -53,14 +53,14 @@ When I'm on the /login page:
 1. I can view the post content, caption, and comments as well as leave a comment and add the post to the signed in user's collection
 
 ### Updating Posts
-* As a logged in user, I want to be able to edit my VSCO post by clicking on the post details page (/:username/gallery/:postId) and clicking on a edit button
+* As a logged in user, I want to be able to edit my WSCO post by clicking on the post details page (/:username/gallery/:postId) and clicking on a edit button
 1. When I click the "Edit" button, I want to make permanent changes to either the caption or the photo image of the post
 2. I want error checking validation for photo URL to make sure its a proper image, and I want caption to have a length constraint
 
 ### Deleting Posts
-* As a logged in user, I want to be able to delete my VSCO posts by clicking a Delete button associated with the Post when navigating to /feed/:postId
+* As a logged in user, I want to be able to delete my WSCO posts by clicking a Delete button associated with the Post when navigating to /feed/:postId
 
-* When I am on the /:username/gallery/:postId page, I can click a "Delete" button to permanently delete a VSCO post in case the user no longer wants the post
+* When I am on the /:username/gallery/:postId page, I can click a "Delete" button to permanently delete a WSCO post in case the user no longer wants the post
 
 ## Journals
 
@@ -92,11 +92,11 @@ When I'm on the /login page:
 ## Collections
 
 ### Viewing Collections
-* As a logged in or logged out user, I want to be able to view a User's collection of liked VSCO posts
+* As a logged in or logged out user, I want to be able to view a User's collection of liked WSCO posts
 
 * When I'm on the /:username:/gallery page as either a logged in or signed out user:
-- I can view a paginated number of that user's liked VSCO posts 
- so that I can read and discover new user VSCO account content
+- I can view a paginated number of that user's liked WSCO posts 
+ so that I can read and discover new user WSCO account content
 
 ### Updating Collections
 * As a logged in user, I want to be able to edit my own user collection liked posts
