@@ -1,15 +1,16 @@
 # MVP Feature List
 
+## Hosting On Render
+## AWS Integration to host gallery and journal photos
+## Users can search for other user's profile/galleries
+
+
 ## New account creation, log in, log out, and guest/demo login
  * Users can sign up, log in, and log out.
  * Users can use a demo login to try the site.
  * Users can't use certain features without logging in (like posting and commenting).
  * Logged in users are directed to their home feed where posts made by other users are shown.
  * Logged out users are directed to a splash page asking them to login again.
-
-## Hosting On Render
-
-## AWS Integration to host gallery and journal photos
 
 ## Posts
  * Logged in AND logged out users can view a user's gallery/posts
@@ -32,3 +33,6 @@
 ## Collections
  * Logged in and logged out users can view other user's collections
  * Logged in users can edit their collections
+
+## Future Features
+* Users can search for 
