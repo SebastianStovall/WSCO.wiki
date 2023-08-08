@@ -35,7 +35,7 @@ So that I can try again without needing to refill forms I entered valid data int
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
-*While on any page of the site:
+* While on any page of the site:
 
 -I can log out of my account and be redirected to a page displaying the index page.
  So that I can easily log out to keep my information secure.
@@ -71,10 +71,10 @@ So that I can try again without needing to refill forms I entered valid data int
 
 ## Journals
 
-###Creating Journals
-*As a logged in user, I want to be able to create user journals which are essentially user Photo Albums
+### Creating Journals
+* As a logged in user, I want to be able to create user journals which are essentially user Photo Albums
 
-*When I'm on the /:username/journal page as a logged in user:
+* When I'm on the /:username/journal page as a logged in user:
 -I can create a new journal for my gallery that other user's can view by pressing a "Create new Journal" button
 -Journal's will be created through a form that all require images, a title, and a description
 
