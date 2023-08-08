@@ -76,7 +76,7 @@ When I'm on the /login page:
 * When I'm on the /:username/journal page as a logged in or logged out user:
 1. I can view a list of the user's journal's
 
-###Updating Journals
+### Updating Journals
 * As a logged in user, I want to be able to edit my Journals by clicking an Edit button associated with the journal when clicking on a journal.
 * When I'm on the /:username/journals/:journalName page:
  1. I can click "Edit" to make changes to the Journal:
