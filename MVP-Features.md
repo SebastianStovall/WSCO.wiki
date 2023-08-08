@@ -1,32 +1,32 @@
 # MVP Feature List
 
 ## New account creation, log in, log out, and guest/demo login
-### Users can sign up, log in, and log out.
-### Users can use a demo login to try the site.
-### Users can't use certain features without logging in (like posting and commenting).
-### Logged in users are directed to their home feed where posts made by other users are shown.
-### Logged out users are directed to a splash page asking them to login again.
+ Users can sign up, log in, and log out.
+ Users can use a demo login to try the site.
+ Users can't use certain features without logging in (like posting and commenting).
+ Logged in users are directed to their home feed where posts made by other users are shown.
+ Logged out users are directed to a splash page asking them to login again.
 
 ## Hosting On Render
 
 ## Posts
-### Logged in AND logged out users can view a user's gallery/posts
-### Logged in users can create a new WSCO post
-### Logged in users can edit their WSCO posts
-### Logged in users can delete their WSCO posts
+ Logged in AND logged out users can view a user's gallery/posts
+ Logged in users can create a new WSCO post
+ Logged in users can edit their WSCO posts
+ Logged in users can delete their WSCO posts
 
 ## Journals
-### Logged in AND logged out users can view a user's journals
-### Logged in users can create a new journal
-### Logged in users can edit their journals
-### Logged in users can delete their journals
+ Logged in AND logged out users can view a user's journals
+ Logged in users can create a new journal
+ Logged in users can edit their journals
+ Logged in users can delete their journals
 
 ## Comments
-### Logged in AND logged out users can view a WSCO post's comments
-### Logged in users can create a comment on a WSCO post
-### Logged in users can edit their comments on a post
-### Logged in users can delete their comments on a post
+ Logged in AND logged out users can view a WSCO post's comments
+ Logged in users can create a comment on a WSCO post
+ Logged in users can edit their comments on a post
+ Logged in users can delete their comments on a post
 
 ## Collections
-### Logged in and logged out users can view other user's collections
-### Logged in users can edit their collections
+ Logged in and logged out users can view other user's collections
+ Logged in users can edit their collections
